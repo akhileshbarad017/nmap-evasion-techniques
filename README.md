@@ -1,4 +1,4 @@
-# 🛡️ Advanced Nmap Stealth & OPSEC Techniques
+# Nmap Evasion Techniques and Cheat Sheet
 
 > **⚠️ Legal Disclaimer:** These techniques are for **authorized security assessments only**. Always obtain explicit written permission before scanning any systems you do not own. Unauthorized scanning may violate local laws and terms of service.
 
@@ -872,3 +872,12 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 <p align="center">
   <sub>Built with ❤️ for the cybersecurity community</sub>
 </p>
+
+## Related projects
+
+| Project | What it does |
+| --- | --- |
+| [network-vapt-checklist](https://github.com/akhileshbarad017/network-vapt-checklist) | Network penetration testing checklist |
+| [api-vapt-checklist](https://github.com/akhileshbarad017/api-vapt-checklist) | API penetration testing checklist |
+| [nessus-report-automation](https://github.com/akhileshbarad017/nessus-report-automation) | Nessus PDF to Excel converter |
+| [nessus-html-report-automation](https://github.com/akhileshbarad017/nessus-html-report-automation) | Nessus HTML to Excel converter |
